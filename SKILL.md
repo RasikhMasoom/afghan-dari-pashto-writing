@@ -1,6 +1,6 @@
 ---
 name: afghan-dari-pashto-writing
-description: "Use when writing, translating or editing anything in Afghan Dari or Pashto, such as posts, messages, letters or website text, or when running a Dari or Pashto training round."
+description: "Use when writing, translating or editing anything in Afghan Dari or Pashto, such as posts, messages, letters or website text, or when running a Dari or Pashto training round. برای نوشتن، ترجمه و ویرایش متن دری و پشتو. د دري او پښتو متنونو د لیکلو، ژباړې او سمون لپاره."
 license: CC-BY-4.0
 metadata:
   author: Ahmad Rasikh Masoom
@@ -97,6 +97,10 @@ All [default] until the user confirms.
 سفارش and فرمایش are both used for a customer order. Ask which one the user prefers.
 
 Useful synonym pairs [book D5, D6]: خوب/نیک، راستی/صداقت، علم/دانش، ترقی/پیشرفت، تعلیم/آموزش، سعادت/خوشبختی. The first or Arabic-origin word is not automatically more formal; choose by the sentence.
+
+## Vocabulary reference
+
+`references/vocabulary.md` holds about 424 Afghan Dari entries with usage: 26 topics from family, food, health and office to verbs by register, connectors, prepositions, confused words, plurals, customer messages, hooks and Dari–Pashto pairs. Open it whenever you write more than a sentence or two, when a word may be Iranian, or when choosing between near-synonyms. Search it by topic instead of reading it all.
 
 ## Pashto: core rules
 
