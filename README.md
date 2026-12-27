@@ -24,13 +24,13 @@
 
 > این مهارت را برایم بساز و نصب کن. فایل SKILL.md را از لینک زیر، و فایل references/vocabulary.md را از همان پوشه بخوان و متن هر دو را بدون تغییر استفاده کن. اگر لینک باز نشد، از من بخواه که فایل را بفرستم. اگر نصب مهارت در حساب من ممکن نیست، در همین گفتگو از قواعد آن پیروی کن. در پایان، به دری بگو که مهارت نصب شد یا نه.
 >
-> https://raw.githubusercontent.com/USERNAME/afghan-dari-pashto-writing/main/skills/afghan-dari-pashto-writing/SKILL.md
+> https://raw.githubusercontent.com/rasikhmasoom/afghan-dari-pashto-writing/main/skills/afghan-dari-pashto-writing/SKILL.md
 
 ### پیغام په پښتو
 
 > دا مهارت زما لپاره جوړ او نصب کړه. د SKILL.md فایل له لاندې لینک څخه، او د references/vocabulary.md فایل له همدې پوښۍ څخه ولوله او متن یې له بدلون پرته وکاروه. که لینک خلاص نه شو، له ما څخه فایل وغواړه. که زما په حساب کې د مهارت نصبول ممکن نه وي، په همدې خبرو اترو کې یې قواعد عملي کړه. په پای کې په پښتو ووایه چې مهارت نصب شو که نه.
 >
-> https://raw.githubusercontent.com/USERNAME/afghan-dari-pashto-writing/main/skills/afghan-dari-pashto-writing/SKILL.md
+> https://raw.githubusercontent.com/rasikhmasoom/afghan-dari-pashto-writing/main/skills/afghan-dari-pashto-writing/SKILL.md
 
 اگر برنامه از شما خواست که نصب را تأیید کنید، آن را تأیید نمایید. در بعضی حساب‌ها، بخش مهارت‌ها فعال نیست.
 
